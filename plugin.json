@@ -1,0 +1,17 @@
+{
+  "name": "prj-reference-check-backchannel",
+  "displayName": "Running High-Signal Candidate Reference Checks That Predict Success (Thực hiện Reference Check ứng viên chuyên sâu dự báo hiệu suất)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-reference-check-backchannel",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Running High-Signal Candidate Reference Checks That Predict Success | Thực hiện Reference Check ứng viên chuyên sâu dự báo hiệu suất - Xây dựng quy trình kiểm tra người tham chiếu có",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-reference-check-backchannel (Thực hiện Reference Check ứng viên chuyên sâu dự báo hiệu suất) to my current task",
+    "Validate inputs and checklist for prj-reference-check-backchannel"
+  ]
+}
